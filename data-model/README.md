@@ -1,3 +1,5 @@
+<p><a href="../README.md"><code>cd ..</code></a>&nbsp;&nbsp;<a href="../architecture/README.md"><code>cat ../architecture/README.md</code></a></p>
+
 # PurpleBPF 데이터 모델 (ERD · Iceberg · dbt)
 
 > 코드 레포: [purpleBPF/purplebpf](https://github.com/purpleBPF/purplebpf) — 아래 경로는 모두 그 레포 기준이다.

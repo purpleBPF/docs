@@ -1,3 +1,5 @@
+<p><a href="../README.md"><code>cd ..</code></a>&nbsp;&nbsp;<a href="../data-model/README.md"><code>cat ../data-model/README.md</code></a></p>
+
 # PurpleBPF 아키텍처
 
 ![architecture](./architecture.png)
